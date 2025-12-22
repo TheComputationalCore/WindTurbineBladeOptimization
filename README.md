@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Wind Turbine Blade Optimization Banner">
+</p>
+
 
 <h1 align="center">🌬️ Wind Turbine Blade Optimization</h1>
 <p align="center">
