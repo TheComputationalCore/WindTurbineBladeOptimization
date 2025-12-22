@@ -3,6 +3,18 @@
 </p>
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 <h1 align="center">🌬️ Wind Turbine Blade Optimization</h1>
 <p align="center">
   Machine Learning + Flask Web App for predicting and optimizing wind turbine blade performance.  
