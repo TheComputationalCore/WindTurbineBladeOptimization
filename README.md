@@ -5,8 +5,8 @@
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assests/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assests/banner-light.svg" />
   <img src="assets/banner-dark.svg" width="100%" alt="Wind Turbine Blade Optimization — Physics-Informed ML Surrogate & Digital Twin" />
 </picture>
 
@@ -32,8 +32,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ticker-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/ticker-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assests/ticker-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assests/ticker-light.svg" />
     <img src="assets/ticker-dark.svg" width="880" alt="Animated Structural Surrogate Ticker" />
   </picture>
 </p>
